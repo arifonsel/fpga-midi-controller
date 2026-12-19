@@ -1,0 +1,5 @@
+# Vivado'nun ürettiği dosyalar dil istatistiğine katılmasın
+fpga-midi-controller.runs/** linguist-generated
+fpga-midi-controller.cache/** linguist-generated
+fpga-midi-controller.hw/** linguist-generated
+*.v linguist-language=Verilog
