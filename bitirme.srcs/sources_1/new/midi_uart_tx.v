@@ -2,7 +2,7 @@
 
 module midi_uart_tx #(
     parameter CLK_FREQ  = 100_000_000,  // Basys3: 100 MHz
-    parameter BAUD_RATE = 38400         // Normalde 32500 ama hairlessda 32500 yok
+    parameter BAUD_RATE = 38400         // Standart MIDI 31250 baud; Hairless MIDI gibi sanal köprülerde 31250 olmadığı için 38400
 )(
     input  wire       clk,       
     input  wire       reset,     
