@@ -5,10 +5,10 @@
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
 # Start of session at: Thu Jul  2 23:33:35 2026
 # Process ID: 19736
-# Current directory: C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1
+# Current directory: C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1
 # Command line: vivado.exe -log top_midi_controller.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_midi_controller.tcl -notrace
-# Log file: C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1/top_midi_controller.vdi
-# Journal file: C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1\vivado.jou
+# Log file: C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1/top_midi_controller.vdi
+# Journal file: C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1\vivado.jou
 # Running On        :Arif
 # Platform          :Windows Server 2016 or Windows 10
 # Operating System  :26200

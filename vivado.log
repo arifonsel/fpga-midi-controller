@@ -5,10 +5,10 @@
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
 # Start of session at: Thu Jul  2 23:20:27 2026
 # Process ID: 6400
-# Current directory: C:/Users/Arif/Desktop/bitirme
-# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13464 C:\Users\Arif\Desktop\bitirme\bitirme.xpr
-# Log file: C:/Users/Arif/Desktop/bitirme/vivado.log
-# Journal file: C:/Users/Arif/Desktop/bitirme\vivado.jou
+# Current directory: C:/Users/Arif/Desktop/fpga-midi-controller
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13464 C:\Users\Arif\Desktop\fpga-midi-controller\fpga-midi-controller.xpr
+# Log file: C:/Users/Arif/Desktop/fpga-midi-controller/vivado.log
+# Journal file: C:/Users/Arif/Desktop/fpga-midi-controller\vivado.jou
 # Running On        :Arif
 # Platform          :Windows Server 2016 or Windows 10
 # Operating System  :26200
@@ -22,7 +22,7 @@
 # Available Virtual :1761 MB
 #-----------------------------------------------------------
 start_gui
-open_project C:/Users/Arif/Desktop/bitirme/bitirme.xpr
+open_project C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.xpr
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:kc705:part0:1.6 available at D:/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kc705/1.6/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at D:/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.6/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at D:/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.7/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
@@ -84,7 +84,7 @@ WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216:part0:2.0 availab
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at D:/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at D:/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at D:/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
-INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/Arif/Desktop/bitirme/bitirme.gen/sources_1'.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.gen/sources_1'.
 Scanning sources...
 Finished scanning sources
 WARNING: [Project 1-509] GeneratedRun file for 'synth_1' not found
@@ -96,8 +96,8 @@ open_project: Time (s): cpu = 00:00:25 ; elapsed = 00:00:11 . Memory (MB): peak 
 update_compile_order -fileset sources_1
 launch_runs impl_1 -to_step write_bitstream -jobs 6
 [Thu Jul  2 23:21:00 2026] Launched synth_1...
-Run output will be captured here: C:/Users/Arif/Desktop/bitirme/bitirme.runs/synth_1/runme.log
+Run output will be captured here: C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/synth_1/runme.log
 [Thu Jul  2 23:21:00 2026] Launched impl_1...
-Run output will be captured here: C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1/runme.log
+Run output will be captured here: C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1/runme.log
 exit
 INFO: [Common 17-206] Exiting Vivado at Thu Jul  2 23:21:24 2026...

@@ -19,14 +19,14 @@ PS/2 klavye ──► ps2_rx ──► midi_controller ──► midi_uart_tx �
 
 | Klasör | İçerik |
 |---|---|
-| `bitirme.srcs/sources_1/new/` | Verilog kaynak kodları |
-| `bitirme.srcs/constrs_1/new/` | XDC kısıt dosyası |
-| `bitirme.runs/impl_1/top_midi_controller.bit` | Karta yüklenebilir bitstream |
-| `bitirme.runs/` | Sentez ve implementasyon çıktıları, raporlar |
-| `bitirme.xpr` | Vivado proje dosyası |
+| `fpga-midi-controller.srcs/sources_1/new/` | Verilog kaynak kodları |
+| `fpga-midi-controller.srcs/constrs_1/new/` | XDC kısıt dosyası |
+| `fpga-midi-controller.runs/impl_1/top_midi_controller.bit` | Karta yüklenebilir bitstream |
+| `fpga-midi-controller.runs/` | Sentez ve implementasyon çıktıları, raporlar |
+| `fpga-midi-controller.xpr` | Vivado proje dosyası |
 
 ## Kullanım
 
-1. `bitirme.xpr` dosyasını Vivado (2024.1) ile açın.
+1. `fpga-midi-controller.xpr` dosyasını Vivado (2024.1) ile açın.
 2. *Generate Bitstream* çalıştırın ya da hazır `top_midi_controller.bit` dosyasını Hardware Manager ile Basys3'e yükleyin.
 3. Klavyeyi Basys3'ün USB HID portuna bağlayın; MIDI çıkışı A18 pininden alınır.

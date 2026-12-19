@@ -5,10 +5,10 @@
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
 # Start of session at: Thu Jul  2 23:20:27 2026
 # Process ID: 6400
-# Current directory: C:/Users/Arif/Desktop/bitirme
-# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13464 C:\Users\Arif\Desktop\bitirme\bitirme.xpr
-# Log file: C:/Users/Arif/Desktop/bitirme/vivado.log
-# Journal file: C:/Users/Arif/Desktop/bitirme\vivado.jou
+# Current directory: C:/Users/Arif/Desktop/fpga-midi-controller
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13464 C:\Users\Arif\Desktop\fpga-midi-controller\fpga-midi-controller.xpr
+# Log file: C:/Users/Arif/Desktop/fpga-midi-controller/vivado.log
+# Journal file: C:/Users/Arif/Desktop/fpga-midi-controller\vivado.jou
 # Running On        :Arif
 # Platform          :Windows Server 2016 or Windows 10
 # Operating System  :26200
@@ -22,7 +22,7 @@
 # Available Virtual :1761 MB
 #-----------------------------------------------------------
 start_gui
-open_project C:/Users/Arif/Desktop/bitirme/bitirme.xpr
+open_project C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.xpr
 update_compile_order -fileset sources_1
 launch_runs impl_1 -to_step write_bitstream -jobs 6
 wait_on_run impl_1

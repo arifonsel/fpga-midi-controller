@@ -4,7 +4,7 @@
 <!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.                   -->
 <!-- Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.   -->
 
-<Project Product="Vivado" Version="7" Minor="67" Path="C:/Users/Arif/Desktop/bitirme/bitirme.xpr">
+<Project Product="Vivado" Version="7" Minor="67" Path="C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
     <Option Name="Id" Val="9f7575bf032a47709318c1d97c6ad66a"/>

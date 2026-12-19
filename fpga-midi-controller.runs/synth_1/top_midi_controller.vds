@@ -5,10 +5,10 @@
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
 # Start of session at: Thu Jul  2 23:32:40 2026
 # Process ID: 8816
-# Current directory: C:/Users/Arif/Desktop/bitirme/bitirme.runs/synth_1
+# Current directory: C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/synth_1
 # Command line: vivado.exe -log top_midi_controller.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_midi_controller.tcl
-# Log file: C:/Users/Arif/Desktop/bitirme/bitirme.runs/synth_1/top_midi_controller.vds
-# Journal file: C:/Users/Arif/Desktop/bitirme/bitirme.runs/synth_1\vivado.jou
+# Log file: C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/synth_1/top_midi_controller.vds
+# Journal file: C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/synth_1\vivado.jou
 # Running On        :Arif
 # Platform          :Windows Server 2016 or Windows 10
 # Operating System  :26200
@@ -35,18 +35,18 @@ INFO: [Synth 8-7075] Helper process launched with PID 2632
 ---------------------------------------------------------------------------------
 Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1363.875 ; gain = 446.805
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'top_midi_controller' [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/sources_1/new/top_midi_controller.v:22]
-INFO: [Synth 8-6157] synthesizing module 'ps2_rx' [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/sources_1/new/ps2_rx.v:23]
-INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/sources_1/new/ps2_rx.v:95]
-INFO: [Synth 8-6155] done synthesizing module 'ps2_rx' (0#1) [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/sources_1/new/ps2_rx.v:23]
-INFO: [Synth 8-6157] synthesizing module 'midi_controller' [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/sources_1/new/midi_controller.v:23]
-INFO: [Synth 8-6157] synthesizing module 'midi_uart_tx' [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/sources_1/new/midi_uart_tx.v:3]
+INFO: [Synth 8-6157] synthesizing module 'top_midi_controller' [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/sources_1/new/top_midi_controller.v:22]
+INFO: [Synth 8-6157] synthesizing module 'ps2_rx' [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/sources_1/new/ps2_rx.v:23]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/sources_1/new/ps2_rx.v:95]
+INFO: [Synth 8-6155] done synthesizing module 'ps2_rx' (0#1) [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/sources_1/new/ps2_rx.v:23]
+INFO: [Synth 8-6157] synthesizing module 'midi_controller' [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/sources_1/new/midi_controller.v:23]
+INFO: [Synth 8-6157] synthesizing module 'midi_uart_tx' [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/sources_1/new/midi_uart_tx.v:3]
 	Parameter CLK_FREQ bound to: 100000000 - type: integer 
 	Parameter BAUD_RATE bound to: 38400 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'midi_uart_tx' (0#1) [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/sources_1/new/midi_uart_tx.v:3]
-INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/sources_1/new/midi_controller.v:181]
-INFO: [Synth 8-6155] done synthesizing module 'midi_controller' (0#1) [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/sources_1/new/midi_controller.v:23]
-INFO: [Synth 8-6155] done synthesizing module 'top_midi_controller' (0#1) [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/sources_1/new/top_midi_controller.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'midi_uart_tx' (0#1) [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/sources_1/new/midi_uart_tx.v:3]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/sources_1/new/midi_controller.v:181]
+INFO: [Synth 8-6155] done synthesizing module 'midi_controller' (0#1) [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/sources_1/new/midi_controller.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'top_midi_controller' (0#1) [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/sources_1/new/top_midi_controller.v:22]
 ---------------------------------------------------------------------------------
 Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1476.086 ; gain = 559.016
 ---------------------------------------------------------------------------------
@@ -64,9 +64,9 @@ INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/constrs_1/new/basys3.xdc]
-Finished Parsing XDC File [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/constrs_1/new/basys3.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/constrs_1/new/basys3.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_midi_controller_propImpl.xdc].
+Parsing XDC File [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/constrs_1/new/basys3.xdc]
+Finished Parsing XDC File [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/constrs_1/new/basys3.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/constrs_1/new/basys3.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_midi_controller_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/top_midi_controller_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 Completed Processing XDC Constraints
 
@@ -285,6 +285,6 @@ INFO: [Common 17-83] Releasing license: Synthesis
 synth_design completed successfully
 synth_design: Time (s): cpu = 00:00:32 ; elapsed = 00:00:37 . Memory (MB): peak = 1579.645 ; gain = 1064.270
 Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1579.645 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'C:/Users/Arif/Desktop/bitirme/bitirme.runs/synth_1/top_midi_controller.dcp' has been generated.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/synth_1/top_midi_controller.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file top_midi_controller_utilization_synth.rpt -pb top_midi_controller_utilization_synth.pb
 INFO: [Common 17-206] Exiting Vivado at Thu Jul  2 23:33:27 2026...

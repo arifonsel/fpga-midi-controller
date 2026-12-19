@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1/top_midi_controller.tcl"
+  variable script "C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1/top_midi_controller.tcl"
   variable category "vivado_impl"
 }
 
@@ -112,15 +112,15 @@ OPTRACE "create in-memory project" START { }
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property webtalk.parent_dir C:/Users/Arif/Desktop/bitirme/bitirme.cache/wt [current_project]
-  set_property parent.project_path C:/Users/Arif/Desktop/bitirme/bitirme.xpr [current_project]
-  set_property ip_output_repo C:/Users/Arif/Desktop/bitirme/bitirme.cache/ip [current_project]
+  set_property webtalk.parent_dir C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.cache/wt [current_project]
+  set_property parent.project_path C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.xpr [current_project]
+  set_property ip_output_repo C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet C:/Users/Arif/Desktop/bitirme/bitirme.runs/synth_1/top_midi_controller.dcp
+  add_files -quiet C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/synth_1/top_midi_controller.dcp
 OPTRACE "read constraints: implementation" START { }
-  read_xdc C:/Users/Arif/Desktop/bitirme/bitirme.srcs/constrs_1/new/basys3.xdc
+  read_xdc C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/constrs_1/new/basys3.xdc
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }

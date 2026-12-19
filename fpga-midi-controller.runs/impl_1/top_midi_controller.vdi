@@ -5,10 +5,10 @@
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
 # Start of session at: Thu Jul  2 23:33:35 2026
 # Process ID: 19736
-# Current directory: C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1
+# Current directory: C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1
 # Command line: vivado.exe -log top_midi_controller.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_midi_controller.tcl -notrace
-# Log file: C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1/top_midi_controller.vdi
-# Journal file: C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1\vivado.jou
+# Log file: C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1/top_midi_controller.vdi
+# Journal file: C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1\vivado.jou
 # Running On        :Arif
 # Platform          :Windows Server 2016 or Windows 10
 # Operating System  :26200
@@ -33,8 +33,8 @@ INFO: [Netlist 29-17] Analyzing 8 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-479] Netlist was created with Vivado 2024.1
 INFO: [Project 1-570] Preparing netlist for logic optimization
-Parsing XDC File [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/constrs_1/new/basys3.xdc]
-Finished Parsing XDC File [C:/Users/Arif/Desktop/bitirme/bitirme.srcs/constrs_1/new/basys3.xdc]
+Parsing XDC File [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/constrs_1/new/basys3.xdc]
+Finished Parsing XDC File [C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.srcs/constrs_1/new/basys3.xdc]
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
 Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1050.723 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
@@ -204,7 +204,7 @@ INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Vivado/2024.1/data/ip'.
 INFO: [DRC 23-27] Running DRC with 2 threads
-INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1/top_midi_controller_drc_opted.rpt.
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1/top_midi_controller_drc_opted.rpt.
 report_drc completed successfully
 INFO: [Timing 38-480] Writing timing data to binary archive.
 Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2005.570 ; gain = 0.000
@@ -217,7 +217,7 @@ Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.067 . Memory (
 Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2005.570 ; gain = 0.000
 Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2005.570 ; gain = 0.000
 Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.104 . Memory (MB): peak = 2005.570 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1/top_midi_controller_opt.dcp' has been generated.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1/top_midi_controller_opt.dcp' has been generated.
 Command: place_design
 Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
 INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
@@ -467,7 +467,7 @@ Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (
 Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2005.570 ; gain = 0.000
 Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2005.570 ; gain = 0.000
 Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.055 . Memory (MB): peak = 2005.570 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1/top_midi_controller_placed.dcp' has been generated.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1/top_midi_controller_placed.dcp' has been generated.
 Command: phys_opt_design
 Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
 INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
@@ -492,7 +492,7 @@ Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (
 Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2019.930 ; gain = 0.000
 Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2019.930 ; gain = 0.000
 Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.045 . Memory (MB): peak = 2019.930 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1/top_midi_controller_physopt.dcp' has been generated.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1/top_midi_controller_physopt.dcp' has been generated.
 Command: route_design
 Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
 INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
@@ -674,13 +674,13 @@ INFO: [Vivado 12-24828] Executing command : report_drc -file top_midi_controller
 Command: report_drc -file top_midi_controller_drc_routed.rpt -pb top_midi_controller_drc_routed.pb -rpx top_midi_controller_drc_routed.rpx
 INFO: [IP_Flow 19-1839] IP Catalog is up to date.
 INFO: [DRC 23-27] Running DRC with 2 threads
-INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1/top_midi_controller_drc_routed.rpt.
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1/top_midi_controller_drc_routed.rpt.
 report_drc completed successfully
 INFO: [Vivado 12-24828] Executing command : report_methodology -file top_midi_controller_methodology_drc_routed.rpt -pb top_midi_controller_methodology_drc_routed.pb -rpx top_midi_controller_methodology_drc_routed.rpx
 Command: report_methodology -file top_midi_controller_methodology_drc_routed.rpt -pb top_midi_controller_methodology_drc_routed.pb -rpx top_midi_controller_methodology_drc_routed.rpx
 INFO: [Timing 38-35] Done setting XDC timing constraints.
 INFO: [DRC 23-133] Running Methodology with 2 threads
-INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1/top_midi_controller_methodology_drc_routed.rpt.
+INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1/top_midi_controller_methodology_drc_routed.rpt.
 report_methodology completed successfully
 INFO: [Vivado 12-24828] Executing command : report_timing_summary -max_paths 10 -report_unconstrained -file top_midi_controller_timing_summary_routed.rpt -pb top_midi_controller_timing_summary_routed.pb -rpx top_midi_controller_timing_summary_routed.rpx -warn_on_violation 
 INFO: [Timing 38-35] Done setting XDC timing constraints.
@@ -715,7 +715,7 @@ Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (
 Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2172.840 ; gain = 0.000
 Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2172.840 ; gain = 0.000
 Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.052 . Memory (MB): peak = 2172.840 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'C:/Users/Arif/Desktop/bitirme/bitirme.runs/impl_1/top_midi_controller_routed.dcp' has been generated.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Arif/Desktop/fpga-midi-controller/fpga-midi-controller.runs/impl_1/top_midi_controller_routed.dcp' has been generated.
 Command: write_bitstream -force top_midi_controller.bit
 Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
 INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
